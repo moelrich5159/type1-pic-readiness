@@ -1,4 +1,4 @@
-const CACHE = 'type1-pic-readiness-v1';
+const CACHE = 'type1-pic-readiness-v2';
 const ASSETS = [
   './',
   './index.html',
